@@ -1,0 +1,29 @@
+# Local dependencies / build artifacts
+node_modules/
+dist/
+dist-ssr/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+.pytest_cache/
+.coverage
+# Local configuration / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Runtime data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+logs/
+*.log
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
